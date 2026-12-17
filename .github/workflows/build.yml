@@ -97,7 +97,7 @@ jobs:
           printf 'Codename: trixie\nArchitectures: amd64 arm64\nComponents: main\nSignWith: yes\n' | tee conf/distributions
           reprepro --outdir ./repo includedeb trixie debs/*.deb
           gpg --armor --export | tee repo/zoey2936.asc
-      - uses: actions/upload-pages-artifact@v5.0.0
+      - uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: repo
       - name: wait
